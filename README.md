@@ -4,7 +4,7 @@
 
 - 🔭 Currently: deep-diving AI Agent infrastructure and evals, one subsystem at a time
 - ✍️ Writing: [shanchuan.me](https://www.shanchuan.me/blog) — agent architecture, translated and dissected
-- 🌱 Learning: Python, LangGraph, RAG
+- 🌱 Learning: Python, LangGraph, RAG, MCP
 - 📫 Contact: [blog](https://www.shanchuan.me) · 1121021693@qq.com
 
 **Stack**

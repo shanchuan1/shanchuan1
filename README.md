@@ -1,13 +1,11 @@
-### 山川 · Shanchuan
+### Shanchuan
 
-**AI Agent 开发工程师**，坐标深圳。专注 Agent 架构与工程落地：Harness、Runtime、Context/Memory、Tool/MCP、评测与演化。
+**AI Agent Engineer** based in Shenzhen. I build agent systems end to end — harness, runtime, context & memory, tools & MCP, evaluation.
 
-AI Agent engineer in Shenzhen, focused on agent architecture and production engineering.
-
-- 🔭 现在在做：AI Agent Infra 学习与实作，按 JD 七大职责逐个拆解验证
-- ✍️ 写作：[shanchuan.me](https://www.shanchuan.me/blog) —— Agent 架构图解转译、实作复盘
-- 🌱 在学：Python、LangGraph、RAG；费曼学习法，学一个讲一个
-- 📫 联系：[博客](https://www.shanchuan.me) · 1121021693@qq.com
+- 🔭 Currently: deep-diving AI Agent infrastructure, one subsystem at a time
+- ✍️ Writing: [shanchuan.me](https://www.shanchuan.me/blog) — agent architecture, translated and dissected
+- 🌱 Learning: Python, LangGraph, RAG
+- 📫 Contact: [blog](https://www.shanchuan.me) · 1121021693@qq.com
 
 **Stack**
 

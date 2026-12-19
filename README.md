@@ -2,7 +2,7 @@
 
 **AI Agent Engineer** based in Shenzhen. I build agent systems end to end — harness, runtime, context & memory, tools & MCP, evaluation.
 
-- 🔭 Currently: deep-diving AI Agent infrastructure, one subsystem at a time
+- 🔭 Currently: deep-diving AI Agent infrastructure and evals, one subsystem at a time
 - ✍️ Writing: [shanchuan.me](https://www.shanchuan.me/blog) — agent architecture, translated and dissected
 - 🌱 Learning: Python, LangGraph, RAG
 - 📫 Contact: [blog](https://www.shanchuan.me) · 1121021693@qq.com
